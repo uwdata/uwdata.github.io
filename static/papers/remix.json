@@ -1,0 +1,42 @@
+{
+  "doi": "10.1109/TVCG.2026.3752578",
+  "web_name": "remix",
+  "title": "Dashboard Remixing: Goal-oriented Organization and Enrichment of Visualizations and Insights",
+  "venue": "TVCG",
+  "year": 2026,
+  "note": "",
+  "start_page": null,
+  "end_page": null,
+  "volume": null,
+  "issue": null,
+  "editors": "",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "location": "",
+  "pdf": "https://arxiv.org/pdf/2611.11542",
+  "abstract": "Dashboard creation requires iteratively authoring multiple views and organizing them into a structured format. However, creators often struggle to step back and assess their own work for organization and refinement due to cognitive limitations. In this work, we propose a pipeline to provide computational support for self-reflection during the design process. Our pipeline automatically infers analytical objectives, discovers implicit patterns, and structures those patterns to surface coherent analytical pathways. It further enriches existing dashboard designs by generating complementary visualizations and aggregating natural language insights based on relationships across data entities (e.g., contrasting, drill-down, and relatedness) to reveal chart connections. Our rule-based pipeline provides objective, verifiable feedback, offering an external perspective while enabling creators to tell their own data stories. Four case studies and six expert interviews demonstrate how this approach helps creators reflect on organizational alternatives and surface hidden analytical opportunities in a principled way, reducing the cognitive burden while encouraging deeper analytical exploration.",
+  "thumbnail": "images/thumbs/remix.png",
+  "figure": "images/figures/remix.png",
+  "caption": "Our recommendation pipeline B consists of four steps ( 1 - 4). The input A is a dashboard with its chart specification and underlying data tables. The output D is a structured webpage consisting of view groups, descriptions of the goals, and data insights reflecting the goals and views in each group. C is an illustration of existing and added views grouped by goals.",
+  "visible": true,
+  "pub_date": "2026-01-01",
+  "mod_date": "2026-12-07",
+  "authors": [
+    {
+      "first_name": "Junran",
+      "last_name": "Yang",
+      "url": "https://homes.cs.washington.edu/~junran/"
+    },
+    {
+      "first_name": "Leilani",
+      "last_name": "Battle",
+      "url": "https://homes.cs.washington.edu/~leibatt/"
+    },
+    {
+      "first_name": "Jane",
+      "last_name": "Hoffswell",
+      "url": "https://jhoffswell.github.io/"
+    }
+  ],
+  "materials": [],
+  "tags": []
+}
